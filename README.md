@@ -1,4 +1,4 @@
-# MiniCNoiSY
+# Mini-CNoiSY Corpus
 
 **Mini-CNoiSY** (Miniature Clean-Noisy Speech from YouTube) is a 354-hour labelled noisy speech corpus designed for the task ASR error estimation. Mini-CNoiSY was used for training and evaluating [WAV2LEV (ICASSP 2026)](https://ieeexplore.ieee.org/document/11462338/), a state-of-the-art WER estimator that predicts the underlying Levenshtein edit operation sequences for speech error.
 
